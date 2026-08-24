@@ -1,0 +1,76 @@
+a{
+    color:azure;
+}
+.shop {
+
+    margin-right: 50px;
+    color: azure;
+}
+.sp {
+    
+    margin-right: 50px;
+}
+.b{
+    background-color: blue;
+}
+.lh {
+    background-color:black;
+   
+    margin-right: 50px;
+}
+.dv {
+   
+    margin-right: 50px;
+}
+.a{
+    background-color: black;
+}
+.km {
+    background-color:black;
+
+    margin-right: 50px;
+}
+.lt{
+    background-color: skyblue;
+}
+.sanpham {
+    float: left;
+    width: 320px;
+    margin: 20px;
+    text-align: center;
+}
+
+.sanpham p {
+    font-size: 20px;
+    font-weight: bold;
+}
+.pc {
+    float: left;
+    width: 320px;
+    margin: 20px;
+    text-align: center;
+}
+
+.pc {
+    font-size: 20px;
+    font-weight: bold;
+}
+.linhkien {
+    clear: both;
+    width: 100%;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.linhkien h2 {
+    margin-bottom: 30px;
+}
+.r{
+    background-color: skyblue;
+}
+.k h2{
+    float: left;
+    margin: 0 30px;
+    background-color:black;
+}
+
